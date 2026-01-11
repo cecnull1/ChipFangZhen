@@ -92,10 +92,13 @@ val channel3Lead = arrayOf(
         0x2d, 0x2d, 0x2b, 0x2b,
         0x3f, 0x3f, 0x3f, 0x3f,
         0x2d, 0x2d, 0x2e, 0x2e,
-    )
+    ),
+
+
 )
 
 fun pv1000Song(t: Long, s: Float): Double = casioPV1000.apply {
+    am = 0b11
     val bpmt = (t/s)*60/(3+4)
     val switch = booleanArrayOf(
         true,  true,  true, true,
@@ -213,5 +216,4 @@ fun pv1000Song(t: Long, s: Float): Double = casioPV1000.apply {
             throw EndException()
         }
     }
-    am = 0b11
 }.update(t, s)

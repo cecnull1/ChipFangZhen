@@ -1,0 +1,72 @@
+package com.github.cecnull1.song
+
+val trackerText: String = """
+    C-3|
+    F#1|
+    F#2|
+    F#1|
+    C-3|
+    F#1|
+    F#2|
+    F#1|
+    C-3|
+    F#1|
+    F#2|
+    F#1|
+    C-3|
+    F#1|
+    F#2|
+    F#1|
+    C-3|
+    A-1|
+    A-2|
+    A-1|
+    C-3|
+    A-1|
+    A-2|
+    A-1|
+    C-3|
+    A-1|
+    A-2|
+    A-1|
+    C-3|
+    A-1|
+    A-2|
+    A-1|
+    C-3|
+    E-1|
+    E-2|
+    E-1|
+    C-3|
+    E-1|
+    E-2|
+    E-1|
+    C-3|
+    E-1|
+    E-2|
+    E-1|
+    C-3|
+    E-1|
+    E-2|
+    E-1|
+    C-3|
+    B-1|
+    B-2|
+    B-1|
+    C-3|
+    B-1|
+    B-2|
+    B-1|
+    C-3|
+    B-1|
+    B-2|
+    B-1|
+    C-3|
+    B-1|
+    B-2|
+    B-1
+""".trimIndent()
+
+fun main() {
+    print(trackerText.replace(Regex("\\s"), "").split("|"))
+}
